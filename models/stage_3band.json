@@ -1,0 +1,246 @@
+{
+ "ef": "stage",
+ "band": "3band",
+ "label": "Maternal stage",
+ "positive": "P1, P3, P4 home cage",
+ "negative": "pre-conception home cage",
+ "encoder": "mlp64",
+ "weight_decay": "1e-3",
+ "step": 2500,
+ "peak_step": 3500,
+ "seed": 2029,
+ "platt": {
+  "a": 0.31449448719624484,
+  "b": -0.4431132626171703
+ },
+ "controls": [
+  "C1ELS32",
+  "C2ELS18",
+  "C5ELS20",
+  "C5ELS40",
+  "C6ELS42",
+  "C7ELS11",
+  "C7ELS22",
+  "C7ELS45",
+  "ECL2ELS51",
+  "ECL2ELS52"
+ ],
+ "nested_loo_auc": {
+  "mean": 0.9064233817640692,
+  "sem": 0.03404211336077241,
+  "n": 10,
+  "p_wilcoxon": 0.0009765625,
+  "mice": {
+   "C1ELS32": 0.9723359090909091,
+   "C2ELS18": 0.9814483333333334,
+   "C5ELS20": 0.9885026190476189,
+   "C5ELS40": 0.8102270454545453,
+   "C6ELS42": 0.9959361363636363,
+   "C7ELS11": 0.9872908333333333,
+   "C7ELS22": 0.8105147023809522,
+   "C7ELS45": 0.9874875000000001,
+   "ECL2ELS51": 0.7014114204545455,
+   "ECL2ELS52": 0.8290793181818181
+  }
+ },
+ "els_auc": {
+  "mean": 0.8504753577441077,
+  "sem": 0.08082529500129823,
+  "n": 6,
+  "p_wilcoxon": 0.03125,
+  "mice": {
+   "E1ELS33": {
+    "auc": 0.9298613636363635,
+    "circular_shift_p": null
+   },
+   "E2ELS3": {
+    "auc": 0.46666805555555557,
+    "circular_shift_p": null
+   },
+   "E3ELS37": {
+    "auc": 0.901575,
+    "circular_shift_p": null
+   },
+   "E4ELS39": {
+    "auc": 0.9952710227272727,
+    "circular_shift_p": null
+   },
+   "E5ELS41": {
+    "auc": 0.8244085227272728,
+    "circular_shift_p": null
+   },
+   "E6ELS44": {
+    "auc": 0.9850681818181818,
+    "circular_shift_p": null
+   }
+  }
+ },
+ "fits_20": {
+  "loading_r_mean": 0.9096595651672027,
+  "medoid_r_with_others": 0.9520532423279631
+ },
+ "n_elements": 20,
+ "n_gold": 4,
+ "elements": [
+  {
+   "element": "msc BLA-MeA 14-23",
+   "share": 0.06888509541749954,
+   "relative_specificity": 0.39611777663230896,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.98
+  },
+  {
+   "element": "msc BLA-MeA 8-12",
+   "share": 0.06381240487098694,
+   "relative_specificity": 0.340334415435791,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "msc CeA-MeA 14-23",
+   "share": 0.06239936500787735,
+   "relative_specificity": 0.3532521426677704,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.94
+  },
+  {
+   "element": "msc CeA-MeA 8-12",
+   "share": 0.050273627042770386,
+   "relative_specificity": 0.28698572516441345,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "msc BLA-MeA 2-7",
+   "share": 0.04781988263130188,
+   "relative_specificity": 0.29523879289627075,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "msc CeA-MeA 2-7",
+   "share": 0.04543972760438919,
+   "relative_specificity": 0.27927401661872864,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "power VHipp 2-7",
+   "share": 0.043870702385902405,
+   "relative_specificity": 0.28449442982673645,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc BLA-CeA 14-23",
+   "share": 0.036138176918029785,
+   "relative_specificity": 0.18543238937854767,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 8-12",
+   "share": 0.03147056698799133,
+   "relative_specificity": 0.17191612720489502,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 2-7",
+   "share": 0.02970578894019127,
+   "relative_specificity": 0.16888390481472015,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "power VHipp 8-12",
+   "share": 0.027711793780326843,
+   "relative_specificity": 0.2831566333770752,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc IL-PrL 2-7",
+   "share": 0.024967342615127563,
+   "relative_specificity": 0.15934507548809052,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.98
+  },
+  {
+   "element": "power VHipp 14-23",
+   "share": 0.024264657869935036,
+   "relative_specificity": 0.3122117221355438,
+   "gold": true,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc IL-NAc 2-7",
+   "share": 0.02378568984568119,
+   "relative_specificity": 0.16592536866664886,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.94
+  },
+  {
+   "element": "msc MeA-NAc 2-7",
+   "share": 0.0235829446464777,
+   "relative_specificity": 0.23283323645591736,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "power NAc 2-7",
+   "share": 0.021594788879156113,
+   "relative_specificity": 0.2078407257795334,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.88
+  },
+  {
+   "element": "msc NAc-PrL 2-7",
+   "share": 0.016666164621710777,
+   "relative_specificity": 0.14765889942646027,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.7
+  },
+  {
+   "element": "msc IL-MeA 2-7",
+   "share": 0.01650424487888813,
+   "relative_specificity": 0.19246472418308258,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.74
+  },
+  {
+   "element": "power MeA 2-7",
+   "share": 0.016478825360536575,
+   "relative_specificity": 0.2620415985584259,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.76
+  },
+  {
+   "element": "msc MeA-NAc 14-23",
+   "share": 0.015851007774472237,
+   "relative_specificity": 0.22797411680221558,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.7
+  }
+ ]
+}

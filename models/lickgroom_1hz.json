@@ -1,0 +1,2578 @@
+{
+ "ef": "lickgroom",
+ "band": "1hz",
+ "label": "Licking vs self-grooming",
+ "positive": "licking",
+ "negative": "self-grooming",
+ "encoder": "linear",
+ "weight_decay": "1e-3",
+ "step": 550,
+ "peak_step": 950,
+ "seed": 2026,
+ "platt": {
+  "a": 1.5747361427468467,
+  "b": -0.3264227203060852
+ },
+ "controls": [
+  "C1ELS32",
+  "C2ELS18",
+  "C5ELS20",
+  "C5ELS40",
+  "C6ELS42",
+  "C7ELS22",
+  "ECL2ELS51",
+  "ECL2ELS52"
+ ],
+ "nested_loo_auc": {
+  "mean": 0.7846505558983398,
+  "sem": 0.026524734642227998,
+  "n": 8,
+  "p_wilcoxon": 0.00390625,
+  "mice": {
+   "C1ELS32": 0.7462494785148102,
+   "C2ELS18": 0.8170164492342599,
+   "C5ELS20": 0.7846913580246914,
+   "C5ELS40": 0.8237507018528918,
+   "C6ELS42": 0.7271466666666667,
+   "C7ELS22": 0.8645962732919255,
+   "ECL2ELS51": 0.6470868529348062,
+   "ECL2ELS52": 0.8666666666666668
+  }
+ },
+ "els_auc": {
+  "mean": 0.7452815469808048,
+  "sem": 0.07765975119495666,
+  "n": 4,
+  "p_wilcoxon": 0.0625,
+  "mice": {
+   "E1ELS33": {
+    "auc": 0.7323720805847743,
+    "circular_shift_p": 0.002183406113537118
+   },
+   "E3ELS37": {
+    "auc": 0.5666666666666667,
+    "circular_shift_p": 0.2558139534883721
+   },
+   "E4ELS39": {
+    "auc": 0.7362541073384448,
+    "circular_shift_p": 0.011737089201877934
+   },
+   "E6ELS44": {
+    "auc": 0.9458333333333334,
+    "circular_shift_p": 0.009433962264150943
+   }
+  }
+ },
+ "fits_20": {
+  "loading_r_mean": 0.9430967815284813,
+  "medoid_r_with_others": 0.966948743108035
+ },
+ "n_elements": 313,
+ "n_gold": 69,
+ "elements": [
+  {
+   "element": "msc IL-VTA 6-7",
+   "share": 0.009090287610888481,
+   "relative_specificity": 0.5275006294250488,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-VTA 7-8",
+   "share": 0.009003137238323689,
+   "relative_specificity": 0.6481020450592041,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-VTA 7-8",
+   "share": 0.008637817576527596,
+   "relative_specificity": 0.6845929622650146,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VTA 7-8",
+   "share": 0.008626102469861507,
+   "relative_specificity": 0.6800125241279602,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VTA 6-7",
+   "share": 0.008574255742132664,
+   "relative_specificity": 0.5178799033164978,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 7-8",
+   "share": 0.00853740330785513,
+   "relative_specificity": 0.5870652198791504,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-VTA 6-7",
+   "share": 0.008135556243360043,
+   "relative_specificity": 0.4793578088283539,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 7-8",
+   "share": 0.007955184206366539,
+   "relative_specificity": 0.5776952505111694,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 6-7",
+   "share": 0.007775609381496906,
+   "relative_specificity": 0.4604409337043762,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 6-7",
+   "share": 0.0074094366282224655,
+   "relative_specificity": 0.45382481813430786,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-MeA 8-9",
+   "share": 0.006764610297977924,
+   "relative_specificity": 0.5596218109130859,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-MeA 7-8",
+   "share": 0.006640615873038769,
+   "relative_specificity": 0.5077393651008606,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-PrL 8-9",
+   "share": 0.006623180117458105,
+   "relative_specificity": 0.5789629817008972,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-PrL 7-8",
+   "share": 0.00655023567378521,
+   "relative_specificity": 0.5256590247154236,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 7-8",
+   "share": 0.0061968471854925156,
+   "relative_specificity": 0.47778281569480896,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-PrL 8-9",
+   "share": 0.006155469920486212,
+   "relative_specificity": 0.44978585839271545,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-MeA 7-8",
+   "share": 0.006135124713182449,
+   "relative_specificity": 0.4290064573287964,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-NAc 8-9",
+   "share": 0.006118667311966419,
+   "relative_specificity": 0.400672972202301,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-IL 8-9",
+   "share": 0.006088136229664087,
+   "relative_specificity": 0.4164539873600006,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 8-9",
+   "share": 0.006075898185372353,
+   "relative_specificity": 0.5037792325019836,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-MeA 8-9",
+   "share": 0.005866480525583029,
+   "relative_specificity": 0.4064483344554901,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-PrL 7-8",
+   "share": 0.005828578025102615,
+   "relative_specificity": 0.3895382583141327,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-NAc 7-8",
+   "share": 0.0057808635756373405,
+   "relative_specificity": 0.35470855236053467,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-MeA 8-9",
+   "share": 0.005768845789134502,
+   "relative_specificity": 0.4354443848133087,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-MeA 7-8",
+   "share": 0.005607994738966227,
+   "relative_specificity": 0.38620877265930176,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 8-9",
+   "share": 0.00556411687284708,
+   "relative_specificity": 0.5072904825210571,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-IL 7-8",
+   "share": 0.005546972621232271,
+   "relative_specificity": 0.35884013772010803,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-PrL 8-9",
+   "share": 0.005520007107406855,
+   "relative_specificity": 0.3629942834377289,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-NAc 8-9",
+   "share": 0.005478886421769857,
+   "relative_specificity": 0.3376472592353821,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 8-9",
+   "share": 0.005409921519458294,
+   "relative_specificity": 0.5180795192718506,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-PrL 7-8",
+   "share": 0.005243896972388029,
+   "relative_specificity": 0.3249298632144928,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-VTA 7-8",
+   "share": 0.00513741048052907,
+   "relative_specificity": 0.40900951623916626,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-NAc 7-8",
+   "share": 0.005079359281808138,
+   "relative_specificity": 0.3006201386451721,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-VTA 8-9",
+   "share": 0.005009444896131754,
+   "relative_specificity": 0.6103448271751404,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-IL 8-9",
+   "share": 0.0049751573242247105,
+   "relative_specificity": 0.3135782480239868,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-VTA 8-9",
+   "share": 0.004913799464702606,
+   "relative_specificity": 0.5633388161659241,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VTA 8-9",
+   "share": 0.004889638163149357,
+   "relative_specificity": 0.6114791035652161,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 8-9",
+   "share": 0.004683573264628649,
+   "relative_specificity": 0.2832864224910736,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-IL 7-8",
+   "share": 0.004605573136359453,
+   "relative_specificity": 0.2829299569129944,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 9-10",
+   "share": 0.004592918790876865,
+   "relative_specificity": 0.4849724769592285,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 7-8",
+   "share": 0.0045739468187093735,
+   "relative_specificity": 0.26749223470687866,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 9-10",
+   "share": 0.004446647595614195,
+   "relative_specificity": 0.4400206208229065,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-IL 9-10",
+   "share": 0.004437112715095282,
+   "relative_specificity": 0.3661165237426758,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-PrL 9-10",
+   "share": 0.004366781562566757,
+   "relative_specificity": 0.3978789150714874,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-NAc 9-10",
+   "share": 0.00430461997166276,
+   "relative_specificity": 0.34497153759002686,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 8-9",
+   "share": 0.004274238366633654,
+   "relative_specificity": 0.2545332610607147,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-MeA 9-10",
+   "share": 0.004265866242349148,
+   "relative_specificity": 0.3365863263607025,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-MeA 9-10",
+   "share": 0.004232095554471016,
+   "relative_specificity": 0.42033252120018005,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-PrL 9-10",
+   "share": 0.004199793562293053,
+   "relative_specificity": 0.3282477557659149,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-PrL 9-10",
+   "share": 0.004132396075874567,
+   "relative_specificity": 0.4351687729358673,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-NAc 9-10",
+   "share": 0.0040999725461006165,
+   "relative_specificity": 0.298644095659256,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-IL 9-10",
+   "share": 0.00404198607429862,
+   "relative_specificity": 0.2906419634819031,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-VTA 6-7",
+   "share": 0.004016015212982893,
+   "relative_specificity": 0.32999303936958313,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-MeA 9-10",
+   "share": 0.003953516948968172,
+   "relative_specificity": 0.35955482721328735,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 7-8",
+   "share": 0.0038460991345345974,
+   "relative_specificity": 0.2310517132282257,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-MeA 6-7",
+   "share": 0.0038143340498209,
+   "relative_specificity": 0.3276800513267517,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 9-10",
+   "share": 0.0037325883749872446,
+   "relative_specificity": 0.3752787411212921,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-VTA 8-9",
+   "share": 0.0037322011776268482,
+   "relative_specificity": 0.3532109260559082,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-PrL 6-7",
+   "share": 0.0035919840447604656,
+   "relative_specificity": 0.32507121562957764,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-PrL 6-7",
+   "share": 0.0035230081994086504,
+   "relative_specificity": 0.2561316192150116,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 6-7",
+   "share": 0.003464690875262022,
+   "relative_specificity": 0.3079129159450531,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-IL 6-7",
+   "share": 0.0034376683179289103,
+   "relative_specificity": 0.24603822827339172,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-MeA 6-7",
+   "share": 0.00330014037899673,
+   "relative_specificity": 0.2831594944000244,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-NAc 6-7",
+   "share": 0.003236436517909169,
+   "relative_specificity": 0.23050780594348907,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-PrL 6-7",
+   "share": 0.003176470985636115,
+   "relative_specificity": 0.22136151790618896,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 5-6",
+   "share": 0.0031698078382760286,
+   "relative_specificity": 0.22802913188934326,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-VTA 9-10",
+   "share": 0.003142137313261628,
+   "relative_specificity": 0.46403783559799194,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-VTA 5-6",
+   "share": 0.0030904323793947697,
+   "relative_specificity": 0.22646087408065796,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 9-10",
+   "share": 0.003087118500843644,
+   "relative_specificity": 0.23332202434539795,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-MeA 6-7",
+   "share": 0.0030057320836931467,
+   "relative_specificity": 0.25850558280944824,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-VTA 9-10",
+   "share": 0.0029750417452305555,
+   "relative_specificity": 0.3154814839363098,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-NAc 6-7",
+   "share": 0.00294858543202281,
+   "relative_specificity": 0.20425362884998322,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-IL 6-7",
+   "share": 0.0029209908097982407,
+   "relative_specificity": 0.2039191722869873,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-MeA 10-11",
+   "share": 0.0028887775260955095,
+   "relative_specificity": 0.26963698863983154,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 9-10",
+   "share": 0.0028881134930998087,
+   "relative_specificity": 0.20869097113609314,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-VTA 10-11",
+   "share": 0.0028737077955156565,
+   "relative_specificity": 0.33110758662223816,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VTA 5-6",
+   "share": 0.0028619535733014345,
+   "relative_specificity": 0.2177768498659134,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VTA 9-10",
+   "share": 0.002844251925125718,
+   "relative_specificity": 0.4544508457183838,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 10-11",
+   "share": 0.002804711926728487,
+   "relative_specificity": 0.35572555661201477,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 6-7",
+   "share": 0.002752832602709532,
+   "relative_specificity": 0.18885578215122223,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-VTA 5-6",
+   "share": 0.002730517415329814,
+   "relative_specificity": 0.213237002491951,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-VTA 5-6",
+   "share": 0.002709711901843548,
+   "relative_specificity": 0.20838278532028198,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-VTA 9-10",
+   "share": 0.002700204262509942,
+   "relative_specificity": 0.39981430768966675,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-MeA 10-11",
+   "share": 0.002646523993462324,
+   "relative_specificity": 0.3111445903778076,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc MeA-PrL 10-11",
+   "share": 0.0025615456979721785,
+   "relative_specificity": 0.32456129789352417,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc BLA-CeA 7-8",
+   "share": 0.002557003404945135,
+   "relative_specificity": 0.18221521377563477,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc BLA-MeA 10-11",
+   "share": 0.002448526443913579,
+   "relative_specificity": 0.2733375132083893,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc BLA-CeA 8-9",
+   "share": 0.0024345347192138433,
+   "relative_specificity": 0.1817653924226761,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-NAc 6-7",
+   "share": 0.0024098828434944153,
+   "relative_specificity": 0.1705067902803421,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 10-11",
+   "share": 0.0023223680909723043,
+   "relative_specificity": 0.2903733551502228,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-PrL 8-9",
+   "share": 0.0023161291610449553,
+   "relative_specificity": 0.16410447657108307,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 14-15",
+   "share": 0.002237615641206503,
+   "relative_specificity": 0.21740588545799255,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 13-14",
+   "share": 0.0021878674160689116,
+   "relative_specificity": 0.2056107521057129,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 9-10",
+   "share": 0.0021866688039153814,
+   "relative_specificity": 0.15988865494728088,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 6-7",
+   "share": 0.0021443294826895,
+   "relative_specificity": 0.16072341799736023,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-NAc 14-15",
+   "share": 0.0021374847274273634,
+   "relative_specificity": 0.19068999588489532,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 13-14",
+   "share": 0.002080169739201665,
+   "relative_specificity": 0.1809532344341278,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 7-8",
+   "share": 0.0020752325654029846,
+   "relative_specificity": 0.15288567543029785,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 9-10",
+   "share": 0.00206118100322783,
+   "relative_specificity": 0.16711267828941345,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc MeA-VTA 10-11",
+   "share": 0.0020436588674783707,
+   "relative_specificity": 0.2577413022518158,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc BLA-NAc 10-11",
+   "share": 0.0019652172923088074,
+   "relative_specificity": 0.2224857211112976,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-PrL 10-11",
+   "share": 0.001894076936878264,
+   "relative_specificity": 0.1482408195734024,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc CeA-NAc 10-11",
+   "share": 0.0018923480529338121,
+   "relative_specificity": 0.19463138282299042,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-VTA 10-11",
+   "share": 0.0018911769147962332,
+   "relative_specificity": 0.30043110251426697,
+   "gold": true,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 10-11",
+   "share": 0.0018879971466958523,
+   "relative_specificity": 0.1784989833831787,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 10-11",
+   "share": 0.001851673936471343,
+   "relative_specificity": 0.16390463709831238,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-PrL 10-11",
+   "share": 0.0017685339553281665,
+   "relative_specificity": 0.20399217307567596,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-NAc 12-13",
+   "share": 0.0017545379232615232,
+   "relative_specificity": 0.16178016364574432,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 22-23",
+   "share": 0.0017493864288553596,
+   "relative_specificity": 0.18722636997699738,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc PrL-VHipp 6-7",
+   "share": 0.0017358005279675126,
+   "relative_specificity": 0.3101274073123932,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc PrL-VTA 10-11",
+   "share": 0.0017276766011491418,
+   "relative_specificity": 0.3040776550769806,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 11-12",
+   "share": 0.0017259734449908137,
+   "relative_specificity": 0.14187105000019073,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-VHipp 6-7",
+   "share": 0.0017183870077133179,
+   "relative_specificity": 0.3044697046279907,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-NAc 15-16",
+   "share": 0.0017178549896925688,
+   "relative_specificity": 0.1722911149263382,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 6-7",
+   "share": 0.001709720236249268,
+   "relative_specificity": 0.13565899431705475,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-PrL 14-15",
+   "share": 0.0016957911429926753,
+   "relative_specificity": 0.14279627799987793,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-IL 10-11",
+   "share": 0.0016897486057132483,
+   "relative_specificity": 0.1774463951587677,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc CeA-VTA 11-12",
+   "share": 0.0016757338307797909,
+   "relative_specificity": 0.23739458620548248,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc NAc-VHipp 6-7",
+   "share": 0.0016665993025526404,
+   "relative_specificity": 0.30156782269477844,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc NAc-PrL 12-13",
+   "share": 0.0016606311546638608,
+   "relative_specificity": 0.17191161215305328,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-PrL 10-11",
+   "share": 0.0016603233525529504,
+   "relative_specificity": 0.23181089758872986,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc BLA-IL 10-11",
+   "share": 0.0016496898606419563,
+   "relative_specificity": 0.20684565603733063,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-MeA 13-14",
+   "share": 0.0016449044924229383,
+   "relative_specificity": 0.24779987335205078,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc NAc-VHipp 7-8",
+   "share": 0.0016308324411511421,
+   "relative_specificity": 0.36382177472114563,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc BLA-CeA 10-11",
+   "share": 0.001624362077564001,
+   "relative_specificity": 0.1467680037021637,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.575
+  },
+  {
+   "element": "msc NAc-PrL 15-16",
+   "share": 0.001623737276531756,
+   "relative_specificity": 0.18956629931926727,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 12-13",
+   "share": 0.0016218931414186954,
+   "relative_specificity": 0.13854371011257172,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-NAc 26-27",
+   "share": 0.0016174559714272618,
+   "relative_specificity": 0.19007551670074463,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-PrL 15-16",
+   "share": 0.0016172627219930291,
+   "relative_specificity": 0.14115993678569794,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-IL 5-6",
+   "share": 0.0016153346514329314,
+   "relative_specificity": 0.14859998226165771,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc MeA-VTA 11-12",
+   "share": 0.0015913398237898946,
+   "relative_specificity": 0.22792178392410278,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc IL-PrL 13-14",
+   "share": 0.001590354135259986,
+   "relative_specificity": 0.13798540830612183,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc VHipp-VTA 6-7",
+   "share": 0.0015509480144828558,
+   "relative_specificity": 0.26761552691459656,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc CeA-MeA 11-12",
+   "share": 0.0015473096864297986,
+   "relative_specificity": 0.19375666975975037,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc NAc-VTA 10-11",
+   "share": 0.0015446769539266825,
+   "relative_specificity": 0.2648197412490845,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc BLA-CeA 5-6",
+   "share": 0.0015305279521271586,
+   "relative_specificity": 0.13022617995738983,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc CeA-IL 5-6",
+   "share": 0.0015300791710615158,
+   "relative_specificity": 0.1354406625032425,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc MeA-VTA 5-6",
+   "share": 0.0015124075580388308,
+   "relative_specificity": 0.17281562089920044,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc IL-NAc 21-22",
+   "share": 0.001511818845756352,
+   "relative_specificity": 0.1687386929988861,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc CeA-PrL 5-6",
+   "share": 0.001508344430476427,
+   "relative_specificity": 0.1376948207616806,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc PrL-VHipp 7-8",
+   "share": 0.0015049128560349345,
+   "relative_specificity": 0.3459290564060211,
+   "gold": true,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc BLA-PrL 5-6",
+   "share": 0.001493042684160173,
+   "relative_specificity": 0.14540494978427887,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.775
+  },
+  {
+   "element": "msc IL-MeA 14-15",
+   "share": 0.001481094746850431,
+   "relative_specificity": 0.2383163869380951,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc MeA-NAc 11-12",
+   "share": 0.0014405377442017198,
+   "relative_specificity": 0.22411960363388062,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc NAc-PrL 5-6",
+   "share": 0.001436770660802722,
+   "relative_specificity": 0.1272205412387848,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.775
+  },
+  {
+   "element": "msc MeA-VTA 12-13",
+   "share": 0.0014305415097624063,
+   "relative_specificity": 0.2275778353214264,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.775
+  },
+  {
+   "element": "msc IL-PrL 21-22",
+   "share": 0.001429121010005474,
+   "relative_specificity": 0.13530290126800537,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc NAc-PrL 22-23",
+   "share": 0.001426519127562642,
+   "relative_specificity": 0.1912776380777359,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc CeA-NAc 22-23",
+   "share": 0.001420913147740066,
+   "relative_specificity": 0.17020729184150696,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-PrL 16-17",
+   "share": 0.001420090440660715,
+   "relative_specificity": 0.13303540647029877,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-NAc 5-6",
+   "share": 0.0014199039433151484,
+   "relative_specificity": 0.12413334101438522,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc IL-NAc 16-17",
+   "share": 0.0014188035856932402,
+   "relative_specificity": 0.15603724122047424,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc IL-NAc 11-12",
+   "share": 0.001409263932146132,
+   "relative_specificity": 0.14210452139377594,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc BLA-VTA 11-12",
+   "share": 0.0014020862290635705,
+   "relative_specificity": 0.2334183305501938,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc CeA-IL 26-27",
+   "share": 0.0014014014741405845,
+   "relative_specificity": 0.18289053440093994,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc BLA-NAc 26-27",
+   "share": 0.0013938655611127615,
+   "relative_specificity": 0.1765524297952652,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc IL-MeA 11-12",
+   "share": 0.0013936480972915888,
+   "relative_specificity": 0.20874327421188354,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc IL-PrL 5-6",
+   "share": 0.0013863187050446868,
+   "relative_specificity": 0.11993926763534546,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.675
+  },
+  {
+   "element": "msc CeA-NAc 5-6",
+   "share": 0.0013844938948750496,
+   "relative_specificity": 0.12872129678726196,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.775
+  },
+  {
+   "element": "msc IL-NAc 27-28",
+   "share": 0.0013833132106810808,
+   "relative_specificity": 0.17776426672935486,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc MeA-NAc 14-15",
+   "share": 0.0013805758208036423,
+   "relative_specificity": 0.24095450341701508,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc BLA-NAc 5-6",
+   "share": 0.001379315392114222,
+   "relative_specificity": 0.13442717492580414,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc IL-NAc 23-24",
+   "share": 0.0013780456501990557,
+   "relative_specificity": 0.16678696870803833,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-VHipp 7-8",
+   "share": 0.0013716311659663916,
+   "relative_specificity": 0.32164937257766724,
+   "gold": true,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc CeA-NAc 26-27",
+   "share": 0.001347572193481028,
+   "relative_specificity": 0.15942168235778809,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc CeA-MeA 14-15",
+   "share": 0.001337098772637546,
+   "relative_specificity": 0.20139968395233154,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc MeA-PrL 13-14",
+   "share": 0.00133661855943501,
+   "relative_specificity": 0.23923476040363312,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.975
+  },
+  {
+   "element": "msc IL-PrL 26-27",
+   "share": 0.0013360128505155444,
+   "relative_specificity": 0.13564835488796234,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc MeA-VTA 13-14",
+   "share": 0.001305905869230628,
+   "relative_specificity": 0.22071322798728943,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc MeA-NAc 13-14",
+   "share": 0.0013040783815085888,
+   "relative_specificity": 0.22974808514118195,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-PrL 22-23",
+   "share": 0.00129488087259233,
+   "relative_specificity": 0.12972865998744965,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc IL-MeA 5-6",
+   "share": 0.0012846349272876978,
+   "relative_specificity": 0.1632402241230011,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.425
+  },
+  {
+   "element": "msc CeA-MeA 15-16",
+   "share": 0.0012839019764214754,
+   "relative_specificity": 0.19838649034500122,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-PrL 17-18",
+   "share": 0.001277387491427362,
+   "relative_specificity": 0.1251825988292694,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc CeA-MeA 13-14",
+   "share": 0.0012587994569912553,
+   "relative_specificity": 0.1904222071170807,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc CeA-VTA 12-13",
+   "share": 0.0012576300650835037,
+   "relative_specificity": 0.20220518112182617,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc BLA-CeA 26-27",
+   "share": 0.0012572654522955418,
+   "relative_specificity": 0.1245494931936264,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "power IL 8-9",
+   "share": 0.0012562142219394445,
+   "relative_specificity": 0.21272607147693634,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc CeA-MeA 5-6",
+   "share": 0.0012536091962829232,
+   "relative_specificity": 0.15205581486225128,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.375
+  },
+  {
+   "element": "msc NAc-PrL 26-27",
+   "share": 0.0012521048774942756,
+   "relative_specificity": 0.19376669824123383,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "power PrL 8-9",
+   "share": 0.0012512427056208253,
+   "relative_specificity": 0.20771856606006622,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc IL-MeA 12-13",
+   "share": 0.0012467092601582408,
+   "relative_specificity": 0.1993735134601593,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc CeA-VTA 13-14",
+   "share": 0.0012464761966839433,
+   "relative_specificity": 0.2097131311893463,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "msc MeA-PrL 14-15",
+   "share": 0.00124143878929317,
+   "relative_specificity": 0.23214595019817352,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc MeA-NAc 12-13",
+   "share": 0.00123616645578295,
+   "relative_specificity": 0.2118917554616928,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc BLA-MeA 5-6",
+   "share": 0.0012345159193500876,
+   "relative_specificity": 0.15491709113121033,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc IL-NAc 24-25",
+   "share": 0.0012198140611872077,
+   "relative_specificity": 0.1568930298089981,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "power NAc 7-8",
+   "share": 0.0012162243947386742,
+   "relative_specificity": 0.18879127502441406,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc MeA-NAc 15-16",
+   "share": 0.0012107613729313016,
+   "relative_specificity": 0.2295438051223755,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.95
+  },
+  {
+   "element": "msc NAc-PrL 16-17",
+   "share": 0.0011986056342720985,
+   "relative_specificity": 0.1610076129436493,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc CeA-NAc 21-22",
+   "share": 0.0011947957100346684,
+   "relative_specificity": 0.15406058728694916,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "power PrL 7-8",
+   "share": 0.0011927206069231033,
+   "relative_specificity": 0.1902996003627777,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "power IL 7-8",
+   "share": 0.001188652473501861,
+   "relative_specificity": 0.19265079498291016,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc NAc-PrL 21-22",
+   "share": 0.0011873584007844329,
+   "relative_specificity": 0.16901083290576935,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc CeA-MeA 12-13",
+   "share": 0.001185978064313531,
+   "relative_specificity": 0.17438560724258423,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc MeA-VHipp 6-7",
+   "share": 0.0011813119053840637,
+   "relative_specificity": 0.26451951265335083,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc MeA-PrL 5-6",
+   "share": 0.001178514794446528,
+   "relative_specificity": 0.15817511081695557,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc CeA-NAc 27-28",
+   "share": 0.0011713989078998566,
+   "relative_specificity": 0.14923720061779022,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc NAc-PrL 11-12",
+   "share": 0.0011700509348884225,
+   "relative_specificity": 0.13868853449821472,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.85
+  },
+  {
+   "element": "msc NAc-PrL 27-28",
+   "share": 0.0011610991787165403,
+   "relative_specificity": 0.18959753215312958,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc BLA-CeA 23-24",
+   "share": 0.0011581655126065016,
+   "relative_specificity": 0.12075559049844742,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "msc MeA-NAc 5-6",
+   "share": 0.0011555829551070929,
+   "relative_specificity": 0.1547059863805771,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc BLA-IL 26-27",
+   "share": 0.0011486731236800551,
+   "relative_specificity": 0.18513460457324982,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-PrL 4-5",
+   "share": 0.0011471315519884229,
+   "relative_specificity": 0.1077849417924881,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.55
+  },
+  {
+   "element": "msc IL-NAc 25-26",
+   "share": 0.0011405212571844459,
+   "relative_specificity": 0.15259622037410736,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc IL-PrL 23-24",
+   "share": 0.001137157087214291,
+   "relative_specificity": 0.12083637714385986,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc BLA-CeA 22-23",
+   "share": 0.0011365287937223911,
+   "relative_specificity": 0.12046163529157639,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.425
+  },
+  {
+   "element": "msc BLA-CeA 27-28",
+   "share": 0.001135926810093224,
+   "relative_specificity": 0.1167653352022171,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "msc IL-PrL 20-21",
+   "share": 0.0011326351668685675,
+   "relative_specificity": 0.11771499365568161,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.7
+  },
+  {
+   "element": "msc MeA-VHipp 7-8",
+   "share": 0.0011322088539600372,
+   "relative_specificity": 0.2979157269001007,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc IL-PrL 18-19",
+   "share": 0.0011274943826720119,
+   "relative_specificity": 0.1166854277253151,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc MeA-PrL 11-12",
+   "share": 0.0011235285783186555,
+   "relative_specificity": 0.19850444793701172,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.7
+  },
+  {
+   "element": "msc CeA-VHipp 6-7",
+   "share": 0.0011219047009944916,
+   "relative_specificity": 0.25390586256980896,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.6
+  },
+  {
+   "element": "msc BLA-CeA 25-26",
+   "share": 0.0011162480805069208,
+   "relative_specificity": 0.11717400699853897,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.425
+  },
+  {
+   "element": "msc CeA-NAc 11-12",
+   "share": 0.0011125297751277685,
+   "relative_specificity": 0.1465722620487213,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc BLA-CeA 32-33",
+   "share": 0.0011113225482404232,
+   "relative_specificity": 0.1134214699268341,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc IL-PrL 2-3",
+   "share": 0.0011079973774030805,
+   "relative_specificity": 0.1087602972984314,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.55
+  },
+  {
+   "element": "power NAc 8-9",
+   "share": 0.001094369450584054,
+   "relative_specificity": 0.19152472913265228,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc BLA-CeA 11-12",
+   "share": 0.0010932318400591612,
+   "relative_specificity": 0.1190796047449112,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.275
+  },
+  {
+   "element": "msc BLA-NAc 22-23",
+   "share": 0.0010927318362519145,
+   "relative_specificity": 0.16211196780204773,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc BLA-MeA 11-12",
+   "share": 0.0010858590248972178,
+   "relative_specificity": 0.1789560765028,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.375
+  },
+  {
+   "element": "msc CeA-PrL 26-27",
+   "share": 0.0010852525010704994,
+   "relative_specificity": 0.18253764510154724,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc IL-PrL 19-20",
+   "share": 0.0010830742539837956,
+   "relative_specificity": 0.11451723426580429,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc VHipp-VTA 7-8",
+   "share": 0.0010814788984134793,
+   "relative_specificity": 0.2400992214679718,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc BLA-CeA 33-34",
+   "share": 0.0010738185374066234,
+   "relative_specificity": 0.11181383579969406,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc BLA-CeA 45-46",
+   "share": 0.001071238424628973,
+   "relative_specificity": 0.11026252806186676,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc CeA-NAc 23-24",
+   "share": 0.0010674982331693172,
+   "relative_specificity": 0.1442854404449463,
+   "gold": false,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc BLA-VHipp 6-7",
+   "share": 0.0010664419969543815,
+   "relative_specificity": 0.2577064633369446,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc CeA-VTA 2-3",
+   "share": 0.0010657820384949446,
+   "relative_specificity": 0.14036041498184204,
+   "gold": false,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.675
+  },
+  {
+   "element": "msc BLA-CeA 4-5",
+   "share": 0.001060181180946529,
+   "relative_specificity": 0.10520067811012268,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc BLA-CeA 46-47",
+   "share": 0.0010581993265077472,
+   "relative_specificity": 0.1108366847038269,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc NAc-VTA 22-23",
+   "share": 0.0010539904469624162,
+   "relative_specificity": 0.21543680131435394,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.925
+  },
+  {
+   "element": "msc IL-PrL 3-4",
+   "share": 0.001052585314027965,
+   "relative_specificity": 0.10369959473609924,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.5
+  },
+  {
+   "element": "msc NAc-PrL 23-24",
+   "share": 0.0010457455646246672,
+   "relative_specificity": 0.16416780650615692,
+   "gold": false,
+   "share_of_20_fits": 0.85,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc MeA-PrL 12-13",
+   "share": 0.0010371027747169137,
+   "relative_specificity": 0.19635438919067383,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc BLA-CeA 24-25",
+   "share": 0.0010326758492738008,
+   "relative_specificity": 0.11281518638134003,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.275
+  },
+  {
+   "element": "msc BLA-CeA 47-48",
+   "share": 0.0010314884129911661,
+   "relative_specificity": 0.10923077166080475,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc CeA-VTA 14-15",
+   "share": 0.0010284418240189552,
+   "relative_specificity": 0.184838205575943,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc BLA-CeA 42-43",
+   "share": 0.0010281609138473868,
+   "relative_specificity": 0.10710278898477554,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.35
+  },
+  {
+   "element": "msc BLA-CeA 21-22",
+   "share": 0.0010264598531648517,
+   "relative_specificity": 0.11426935344934464,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc IL-MeA 15-16",
+   "share": 0.0010236947564408183,
+   "relative_specificity": 0.1964840292930603,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc IL-NAc 17-18",
+   "share": 0.0010209132451564074,
+   "relative_specificity": 0.13101381063461304,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "msc BLA-CeA 29-30",
+   "share": 0.0010146225104108453,
+   "relative_specificity": 0.10948485136032104,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc CeA-IL 22-23",
+   "share": 0.0010140013182535768,
+   "relative_specificity": 0.14790479838848114,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "msc BLA-CeA 41-42",
+   "share": 0.0010116029297932982,
+   "relative_specificity": 0.10601004213094711,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc BLA-CeA 30-31",
+   "share": 0.0010047409450635314,
+   "relative_specificity": 0.10876096040010452,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc IL-PrL 25-26",
+   "share": 0.0009992687264457345,
+   "relative_specificity": 0.11500222980976105,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc IL-PrL 27-28",
+   "share": 0.0009978688322007656,
+   "relative_specificity": 0.11622661352157593,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.675
+  },
+  {
+   "element": "msc BLA-CeA 14-15",
+   "share": 0.0009935835842043161,
+   "relative_specificity": 0.11305239796638489,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.2
+  },
+  {
+   "element": "msc CeA-IL 27-28",
+   "share": 0.0009880850557237864,
+   "relative_specificity": 0.15450257062911987,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc CeA-MeA 26-27",
+   "share": 0.0009868027409538627,
+   "relative_specificity": 0.18958470225334167,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc CeA-NAc 25-26",
+   "share": 0.0009830989874899387,
+   "relative_specificity": 0.13340364396572113,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc BLA-CeA 2-3",
+   "share": 0.000982009689323604,
+   "relative_specificity": 0.10598056763410568,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc BLA-MeA 15-16",
+   "share": 0.0009798863902688026,
+   "relative_specificity": 0.19280888140201569,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.575
+  },
+  {
+   "element": "msc BLA-CeA 15-16",
+   "share": 0.0009795611258596182,
+   "relative_specificity": 0.11294933408498764,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.175
+  },
+  {
+   "element": "msc BLA-CeA 31-32",
+   "share": 0.000977909192442894,
+   "relative_specificity": 0.10655194520950317,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.3
+  },
+  {
+   "element": "msc BLA-CeA 48-49",
+   "share": 0.0009746431605890393,
+   "relative_specificity": 0.10578777641057968,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.3
+  },
+  {
+   "element": "msc CeA-VTA 15-16",
+   "share": 0.0009745543356984854,
+   "relative_specificity": 0.18779265880584717,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc BLA-NAc 27-28",
+   "share": 0.0009706771816127002,
+   "relative_specificity": 0.14466872811317444,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.525
+  },
+  {
+   "element": "msc BLA-CeA 34-35",
+   "share": 0.0009690016740933061,
+   "relative_specificity": 0.10508038103580475,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc IL-NAc 20-21",
+   "share": 0.0009659139323048294,
+   "relative_specificity": 0.1310311108827591,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc CeA-MeA 16-17",
+   "share": 0.0009656563634052873,
+   "relative_specificity": 0.1687106192111969,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.6
+  },
+  {
+   "element": "msc BLA-CeA 28-29",
+   "share": 0.0009651075815781951,
+   "relative_specificity": 0.1069573163986206,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc BLA-CeA 49-50",
+   "share": 0.0009614595328457654,
+   "relative_specificity": 0.10501832515001297,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.275
+  },
+  {
+   "element": "msc BLA-CeA 44-45",
+   "share": 0.0009603958460502326,
+   "relative_specificity": 0.10370995104312897,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.275
+  },
+  {
+   "element": "msc BLA-NAc 23-24",
+   "share": 0.000958784541580826,
+   "relative_specificity": 0.14707154035568237,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.6
+  },
+  {
+   "element": "msc MeA-VTA 14-15",
+   "share": 0.0009567365632392466,
+   "relative_specificity": 0.18475644290447235,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc BLA-NAc 25-26",
+   "share": 0.0009540091850794852,
+   "relative_specificity": 0.14477433264255524,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.55
+  },
+  {
+   "element": "msc BLA-CeA 50-51",
+   "share": 0.0009535386343486607,
+   "relative_specificity": 0.10505924373865128,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc BLA-MeA 14-15",
+   "share": 0.0009525826317258179,
+   "relative_specificity": 0.18738748133182526,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.55
+  },
+  {
+   "element": "msc CeA-IL 25-26",
+   "share": 0.0009492419194430113,
+   "relative_specificity": 0.14631518721580505,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.675
+  },
+  {
+   "element": "power CeA 8-9",
+   "share": 0.0009461542940698564,
+   "relative_specificity": 0.19494912028312683,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.575
+  },
+  {
+   "element": "power CeA 7-8",
+   "share": 0.0009342088014818728,
+   "relative_specificity": 0.1823962926864624,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc BLA-CeA 40-41",
+   "share": 0.0009267399436794221,
+   "relative_specificity": 0.10108406841754913,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc IL-MeA 26-27",
+   "share": 0.0009266011184081435,
+   "relative_specificity": 0.20231692492961884,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "msc NAc-PrL 24-25",
+   "share": 0.0009263484971597791,
+   "relative_specificity": 0.15610985457897186,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc IL-PrL 24-25",
+   "share": 0.0009262842359021306,
+   "relative_specificity": 0.11015311628580093,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.525
+  },
+  {
+   "element": "msc BLA-VTA 2-3",
+   "share": 0.0009254449396394193,
+   "relative_specificity": 0.13694065809249878,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.575
+  },
+  {
+   "element": "msc NAc-VTA 11-12",
+   "share": 0.0009209660929627717,
+   "relative_specificity": 0.1940089613199234,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc BLA-CeA 20-21",
+   "share": 0.0009163452195934951,
+   "relative_specificity": 0.10721991211175919,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.125
+  },
+  {
+   "element": "msc IL-NAc 4-5",
+   "share": 0.0009147460805252194,
+   "relative_specificity": 0.09732247143983841,
+   "gold": false,
+   "share_of_20_fits": 0.35,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc BLA-CeA 43-44",
+   "share": 0.0009142591734416783,
+   "relative_specificity": 0.10068105161190033,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc BLA-CeA 3-4",
+   "share": 0.0009141518385149539,
+   "relative_specificity": 0.09827461838722229,
+   "gold": false,
+   "share_of_20_fits": 0.45,
+   "share_of_loo_models": 0.275
+  },
+  {
+   "element": "msc BLA-IL 22-23",
+   "share": 0.0009056897251866758,
+   "relative_specificity": 0.16022218763828278,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.65
+  },
+  {
+   "element": "msc BLA-CeA 13-14",
+   "share": 0.0009055572445504367,
+   "relative_specificity": 0.1081511378288269,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.1
+  },
+  {
+   "element": "msc IL-VTA 26-27",
+   "share": 0.000903886859305203,
+   "relative_specificity": 0.1704338937997818,
+   "gold": false,
+   "share_of_20_fits": 0.8,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "msc BLA-CeA 35-36",
+   "share": 0.0009012814844027162,
+   "relative_specificity": 0.10033120214939117,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.225
+  },
+  {
+   "element": "msc MeA-PrL 15-16",
+   "share": 0.0009012687369249761,
+   "relative_specificity": 0.19780968129634857,
+   "gold": false,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.875
+  },
+  {
+   "element": "msc CeA-VHipp 7-8",
+   "share": 0.0008982211002148688,
+   "relative_specificity": 0.2640112638473511,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.375
+  },
+  {
+   "element": "msc PrL-VHipp 5-6",
+   "share": 0.0008978514815680683,
+   "relative_specificity": 0.17820283770561218,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc BLA-PrL 26-27",
+   "share": 0.0008955766097642481,
+   "relative_specificity": 0.18392746150493622,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.6
+  },
+  {
+   "element": "msc IL-VTA 12-13",
+   "share": 0.0008880041423253715,
+   "relative_specificity": 0.18277600407600403,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.7
+  },
+  {
+   "element": "msc NAc-VTA 15-16",
+   "share": 0.0008822542149573565,
+   "relative_specificity": 0.19934293627738953,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "msc BLA-CeA 51-52",
+   "share": 0.000879604194778949,
+   "relative_specificity": 0.10030467808246613,
+   "gold": false,
+   "share_of_20_fits": 0.4,
+   "share_of_loo_models": 0.25
+  },
+  {
+   "element": "msc IL-VHipp 5-6",
+   "share": 0.0008785909158177674,
+   "relative_specificity": 0.17493562400341034,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.375
+  },
+  {
+   "element": "msc NAc-VTA 14-15",
+   "share": 0.0008768122643232346,
+   "relative_specificity": 0.1980282962322235,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.825
+  },
+  {
+   "element": "msc CeA-NAc 42-43",
+   "share": 0.0008765921811573207,
+   "relative_specificity": 0.11547765880823135,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.35
+  },
+  {
+   "element": "msc IL-VTA 11-12",
+   "share": 0.0008738217875361443,
+   "relative_specificity": 0.1848861575126648,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.7
+  },
+  {
+   "element": "msc IL-PrL 28-29",
+   "share": 0.0008711984264664352,
+   "relative_specificity": 0.10954392701387405,
+   "gold": false,
+   "share_of_20_fits": 0.4,
+   "share_of_loo_models": 0.5
+  },
+  {
+   "element": "power VTA 8-9",
+   "share": 0.0008704305510036647,
+   "relative_specificity": 0.18573987483978271,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "msc CeA-IL 21-22",
+   "share": 0.0008662400068715215,
+   "relative_specificity": 0.13123002648353577,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.55
+  },
+  {
+   "element": "msc CeA-NAc 15-16",
+   "share": 0.0008653202676214278,
+   "relative_specificity": 0.1260005086660385,
+   "gold": false,
+   "share_of_20_fits": 0.4,
+   "share_of_loo_models": 0.775
+  },
+  {
+   "element": "msc BLA-NAc 11-12",
+   "share": 0.0008605648181401193,
+   "relative_specificity": 0.14218750596046448,
+   "gold": false,
+   "share_of_20_fits": 0.45,
+   "share_of_loo_models": 0.4
+  },
+  {
+   "element": "msc NAc-VHipp 5-6",
+   "share": 0.0008594816317781806,
+   "relative_specificity": 0.1745615452528,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.375
+  },
+  {
+   "element": "msc NAc-VTA 12-13",
+   "share": 0.0008579677087254822,
+   "relative_specificity": 0.18420107662677765,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.725
+  },
+  {
+   "element": "msc BLA-NAc 21-22",
+   "share": 0.00085645163198933,
+   "relative_specificity": 0.1397978961467743,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.5
+  },
+  {
+   "element": "msc CeA-PrL 22-23",
+   "share": 0.0008505352889187634,
+   "relative_specificity": 0.14936967194080353,
+   "gold": false,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.625
+  },
+  {
+   "element": "msc NAc-VHipp 8-9",
+   "share": 0.0008489719475619495,
+   "relative_specificity": 0.27596884965896606,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.325
+  },
+  {
+   "element": "msc BLA-CeA 17-18",
+   "share": 0.0008483111741952598,
+   "relative_specificity": 0.10460136085748672,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.05
+  },
+  {
+   "element": "msc CeA-NAc 16-17",
+   "share": 0.0008481504628434777,
+   "relative_specificity": 0.12565015256404877,
+   "gold": false,
+   "share_of_20_fits": 0.35,
+   "share_of_loo_models": 0.75
+  },
+  {
+   "element": "power PrL 9-10",
+   "share": 0.0008476286893710494,
+   "relative_specificity": 0.17707191407680511,
+   "gold": false,
+   "share_of_20_fits": 0.55,
+   "share_of_loo_models": 0.475
+  },
+  {
+   "element": "msc BLA-CeA 12-13",
+   "share": 0.0008453115588054061,
+   "relative_specificity": 0.10420846194028854,
+   "gold": false,
+   "share_of_20_fits": 0.45,
+   "share_of_loo_models": 0.05
+  },
+  {
+   "element": "msc CeA-NAc 24-25",
+   "share": 0.0008451989269815385,
+   "relative_specificity": 0.1250077337026596,
+   "gold": false,
+   "share_of_20_fits": 0.45,
+   "share_of_loo_models": 0.5
+  }
+ ]
+}

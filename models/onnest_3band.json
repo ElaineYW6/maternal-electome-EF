@@ -1,0 +1,222 @@
+{
+ "ef": "onnest",
+ "band": "3band",
+ "label": "On-nest",
+ "positive": "on nest",
+ "negative": "off nest",
+ "encoder": "mlp64",
+ "weight_decay": "1e-2",
+ "step": 5700,
+ "peak_step": 10500,
+ "seed": 2025,
+ "platt": {
+  "a": 0.6439114237325425,
+  "b": -0.19046333109173788
+ },
+ "controls": [
+  "C1ELS32",
+  "C2ELS18",
+  "C5ELS20",
+  "C5ELS40",
+  "C6ELS42",
+  "C7ELS11",
+  "C7ELS22",
+  "C7ELS45",
+  "ECL2ELS51",
+  "ECL2ELS52"
+ ],
+ "nested_loo_auc": {
+  "mean": 0.8207112675981572,
+  "sem": 0.02309615908459703,
+  "n": 10,
+  "p_wilcoxon": 0.0009765625,
+  "mice": {
+   "C1ELS32": 0.728323523947108,
+   "C2ELS18": 0.8671865088859969,
+   "C5ELS20": 0.8463066589983586,
+   "C5ELS40": 0.8815394136587289,
+   "C6ELS42": 0.7685140191236898,
+   "C7ELS11": 0.8404015401176446,
+   "C7ELS22": 0.9261427400288846,
+   "C7ELS45": 0.6934521087221187,
+   "ECL2ELS51": 0.792695976124323,
+   "ECL2ELS52": 0.8625501863747186
+  }
+ },
+ "els_auc": {
+  "mean": 0.7393420250521073,
+  "sem": 0.0807482459402125,
+  "n": 6,
+  "p_wilcoxon": 0.046875,
+  "mice": {
+   "E1ELS33": {
+    "auc": 0.8479168909220753,
+    "circular_shift_p": 0.00011904761904761905
+   },
+   "E2ELS3": {
+    "auc": 0.4116161187338677,
+    "circular_shift_p": 0.9961111111111111
+   },
+   "E3ELS37": {
+    "auc": 0.8754144497128769,
+    "circular_shift_p": 0.0002777777777777778
+   },
+   "E4ELS39": {
+    "auc": 0.8193944676070003,
+    "circular_shift_p": 0.0007142857142857143
+   },
+   "E5ELS41": {
+    "auc": 0.5804074125145195,
+    "circular_shift_p": 0.018452380952380953
+   },
+   "E6ELS44": {
+    "auc": 0.9013028108223048,
+    "circular_shift_p": 0.00035714285714285714
+   }
+  }
+ },
+ "fits_20": {
+  "loading_r_mean": 0.9912114784811749,
+  "medoid_r_with_others": 0.9949650473845649
+ },
+ "n_elements": 14,
+ "n_gold": 6,
+ "elements": [
+  {
+   "element": "msc BLA-CeA 14-23",
+   "share": 0.09158450365066528,
+   "relative_specificity": 0.31778889894485474,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-NAc 8-12",
+   "share": 0.09117674082517624,
+   "relative_specificity": 0.43591174483299255,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.96
+  },
+  {
+   "element": "msc MeA-VTA 2-7",
+   "share": 0.0750451311469078,
+   "relative_specificity": 0.39967700839042664,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 8-12",
+   "share": 0.07441353052854538,
+   "relative_specificity": 0.2924221158027649,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "msc MeA-VTA 14-23",
+   "share": 0.07012002170085907,
+   "relative_specificity": 0.42964881658554077,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.94
+  },
+  {
+   "element": "msc CeA-NAc 8-12",
+   "share": 0.056519217789173126,
+   "relative_specificity": 0.34038156270980835,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc BLA-CeA 2-7",
+   "share": 0.05594118312001228,
+   "relative_specificity": 0.25646480917930603,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "msc MeA-VTA 8-12",
+   "share": 0.0299249105155468,
+   "relative_specificity": 0.26465386152267456,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.8
+  },
+  {
+   "element": "power BLA 2-7",
+   "share": 0.0269143246114254,
+   "relative_specificity": 0.27913740277290344,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.9
+  },
+  {
+   "element": "msc IL-PrL 2-7",
+   "share": 0.02425486594438553,
+   "relative_specificity": 0.18167941272258759,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.84
+  },
+  {
+   "element": "msc BLA-NAc 2-7",
+   "share": 0.023159032687544823,
+   "relative_specificity": 0.21216794848442078,
+   "gold": false,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.72
+  },
+  {
+   "element": "power BLA 8-12",
+   "share": 0.021726347506046295,
+   "relative_specificity": 0.35944217443466187,
+   "gold": true,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.72
+  },
+  {
+   "element": "msc BLA-IL 8-12",
+   "share": 0.02115117572247982,
+   "relative_specificity": 0.2617756128311157,
+   "gold": false,
+   "share_of_20_fits": 0.65,
+   "share_of_loo_models": 0.54
+  },
+  {
+   "element": "power VTA 2-7",
+   "share": 0.019713880494236946,
+   "relative_specificity": 0.27373722195625305,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.64
+  }
+ ],
+ "p8_auc": {
+  "mice": {
+   "C1ELS32": 0.9198352630235317,
+   "C2ELS18": 0.8602437302204138,
+   "C5ELS20": 0.6942519065964304,
+   "C5ELS40": 0.9160897715322878,
+   "C6ELS42": 0.9194940143208772,
+   "C7ELS11": 0.9544653913043479,
+   "C7ELS22": 0.8903892857680633,
+   "C7ELS45": 0.7124576822916667,
+   "E1ELS33": 0.8069809922751315,
+   "E2ELS3": 0.9335474791754882,
+   "E3ELS37": 0.7241501632965048,
+   "E4ELS39": 0.9239438714933585,
+   "E5ELS41": 0.6234941531941611,
+   "E6ELS44": 0.88865,
+   "ECL2ELS51": 0.8568190377735494,
+   "ECL2ELS52": 0.40375984246242635
+  },
+  "controls_mean": 0.8127805925293595,
+  "controls_sem": 0.05325231122718489,
+  "els_mean": 0.8167944432391074,
+  "els_sem": 0.05043800186709708
+ }
+}

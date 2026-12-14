@@ -1,12 +1,7 @@
 name: tutorial
 
 # Smoke test that `git clone -> pip install -e . -> run examples/tutorial.ipynb`
-# actually works on a fresh machine, across the OS / Python matrix.
-#
-# The portable `.pt` format (see scripts/convert_models_to_portable.py)
-# decoupled the loader from torch's pickle internals, so we can test on
-# Python 3.9 ... 3.13 and all three runners. If this matrix is green,
-# any reader of the GitHub repo can run the demo on any modern setup.
+# works on a fresh machine, across the OS / Python matrix.
 
 on:
   push:
@@ -50,13 +45,17 @@ jobs:
             print(f"torch  = {torch.__version__}")
             print(f"numpy  = {numpy.__version__}")
 
-      - name: Smoke-test loader from a directory outside the repo
+      - name: Load the eight trained EFs
         shell: python
         run: |
-            from electome.models_registry import list_ef_models, load_ef_model
-            for name in list_ef_models():
-                m = load_ef_model(name)
-                print(f"{name}: dim_in={m.dim_in}, h={m.h}")
+            import numpy as np
+            from electome.constants import EFS, n_features
+            from electome.scoring import load_ef
+            for ef in EFS:
+                for band in ('3band', '1hz'):
+                    m = load_ef(ef, band)
+                    p = m.probability(np.random.default_rng(0).random((5, n_features(band))))
+                    print(m, p.round(3))
 
       - name: Execute examples/tutorial.ipynb
         shell: bash
@@ -76,9 +75,8 @@ jobs:
           NBCONVERT_RC=$rc python <<'PY'
           import json, os, re, sys
 
-          # The tutorial draws: loading-score time series, per-recording AUC
-          # bars, scree plot, and the 3-band (bar) and 1-Hz (dot) dual-filter
-          # heatmaps.
+          # The tutorial draws: on-nest scores over time, per-recording AUC,
+          # the elements of the two on-nest EFs, and a scree plot.
           EXPECTED_FIGURES = 5
 
           ansi = re.compile(r'\x1b\[[0-9;]*m')

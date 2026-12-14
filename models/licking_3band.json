@@ -1,0 +1,166 @@
+{
+ "ef": "licking",
+ "band": "3band",
+ "label": "Licking",
+ "positive": "licking",
+ "negative": "other on-nest windows",
+ "encoder": "linear",
+ "weight_decay": "1e-2",
+ "step": 8550,
+ "peak_step": 11800,
+ "seed": 2042,
+ "platt": {
+  "a": 0.6562499797461734,
+  "b": -0.002373160804805379
+ },
+ "controls": [
+  "C1ELS32",
+  "C2ELS18",
+  "C5ELS20",
+  "C5ELS40",
+  "C6ELS42",
+  "C7ELS11",
+  "C7ELS22",
+  "C7ELS45",
+  "ECL2ELS51",
+  "ECL2ELS52"
+ ],
+ "nested_loo_auc": {
+  "mean": 0.8495855702251951,
+  "sem": 0.03511264666390724,
+  "n": 10,
+  "p_wilcoxon": 0.0009765625,
+  "mice": {
+   "C1ELS32": 0.5894405821115954,
+   "C2ELS18": 0.8614976926942933,
+   "C5ELS20": 0.7903271028037383,
+   "C5ELS40": 0.927930484510604,
+   "C6ELS42": 0.7687275341480949,
+   "C7ELS11": 0.9562035823503713,
+   "C7ELS22": 0.9582855902052815,
+   "C7ELS45": 0.89078491665318,
+   "ECL2ELS51": 0.8583697891530315,
+   "ECL2ELS52": 0.894288427621761
+  }
+ },
+ "els_auc": {
+  "mean": 0.8213266924535004,
+  "sem": 0.0477436034521465,
+  "n": 6,
+  "p_wilcoxon": 0.015625,
+  "mice": {
+   "E1ELS33": {
+    "auc": 0.8492863310128974,
+    "circular_shift_p": 0.0004484304932735426
+   },
+   "E2ELS3": {
+    "auc": 0.6551071878940732,
+    "circular_shift_p": 0.037037037037037035
+   },
+   "E3ELS37": {
+    "auc": 0.930727881267115,
+    "circular_shift_p": 0.0003673769287288758
+   },
+   "E4ELS39": {
+    "auc": 0.9057513914656772,
+    "circular_shift_p": 0.0003695491500369549
+   },
+   "E5ELS41": {
+    "auc": 0.6952254641909814,
+    "circular_shift_p": 0.009900990099009901
+   },
+   "E6ELS44": {
+    "auc": 0.891861898890259,
+    "circular_shift_p": 0.009191176470588236
+   }
+  }
+ },
+ "fits_20": {
+  "loading_r_mean": 0.9057760881834668,
+  "medoid_r_with_others": 0.9452262084823355
+ },
+ "n_elements": 10,
+ "n_gold": 7,
+ "elements": [
+  {
+   "element": "msc CeA-PrL 2-7",
+   "share": 0.12155410647392273,
+   "relative_specificity": 0.4950832724571228,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 2-7",
+   "share": 0.0876358151435852,
+   "relative_specificity": 0.3885783553123474,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 0.98
+  },
+  {
+   "element": "msc IL-PrL 8-12",
+   "share": 0.07727420330047607,
+   "relative_specificity": 0.3548664450645447,
+   "gold": true,
+   "share_of_20_fits": 0.9,
+   "share_of_loo_models": 0.92
+  },
+  {
+   "element": "msc BLA-PrL 2-7",
+   "share": 0.07453370094299316,
+   "relative_specificity": 0.43036532402038574,
+   "gold": true,
+   "share_of_20_fits": 1.0,
+   "share_of_loo_models": 1.0
+  },
+  {
+   "element": "msc NAc-PrL 8-12",
+   "share": 0.07172439247369766,
+   "relative_specificity": 0.4330305755138397,
+   "gold": true,
+   "share_of_20_fits": 0.95,
+   "share_of_loo_models": 0.96
+  },
+  {
+   "element": "msc CeA-IL 2-7",
+   "share": 0.05392693355679512,
+   "relative_specificity": 0.3203381896018982,
+   "gold": true,
+   "share_of_20_fits": 0.7,
+   "share_of_loo_models": 0.72
+  },
+  {
+   "element": "msc IL-PrL 2-7",
+   "share": 0.05221519619226456,
+   "relative_specificity": 0.2751610577106476,
+   "gold": false,
+   "share_of_20_fits": 0.75,
+   "share_of_loo_models": 0.74
+  },
+  {
+   "element": "msc IL-NAc 2-7",
+   "share": 0.05001349374651909,
+   "relative_specificity": 0.2860793173313141,
+   "gold": false,
+   "share_of_20_fits": 0.5,
+   "share_of_loo_models": 0.62
+  },
+  {
+   "element": "msc CeA-NAc 2-7",
+   "share": 0.048700571060180664,
+   "relative_specificity": 0.2943081557750702,
+   "gold": false,
+   "share_of_20_fits": 0.4,
+   "share_of_loo_models": 0.52
+  },
+  {
+   "element": "msc IL-NAc 8-12",
+   "share": 0.04433910548686981,
+   "relative_specificity": 0.3098742663860321,
+   "gold": true,
+   "share_of_20_fits": 0.6,
+   "share_of_loo_models": 0.6
+  }
+ ]
+}

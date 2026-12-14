@@ -1,0 +1,1122 @@
+{
+ "C1ELS32_Pre": {
+  "mouse": "C1ELS32",
+  "stage": "Pre",
+  "recording": "MouseC1F3ELS32_240829_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC1F3ELS32_240829_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC1F3ELS32_240829_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C1ELS32_E17": {
+  "mouse": "C1ELS32",
+  "stage": "E17",
+  "recording": "MouseC1F3ELS32_240923_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC1F3ELS32_240923_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC1F3ELS32_240923_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C1ELS32_P1": {
+  "mouse": "C1ELS32",
+  "stage": "P1",
+  "recording": "MouseC1F3ELS32_240928_001",
+  "lfp": "P1 Recordings/Data/MouseC1F3ELS32_240928_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC1F3ELS32_240928_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C1_ELS32.xlsx"
+  }
+ },
+ "C1ELS32_P3": {
+  "mouse": "C1ELS32",
+  "stage": "P3",
+  "recording": "MouseC1F3ELS32_240930_001",
+  "lfp": "P3 Recordings/Data/MouseC1F3ELS32_240930_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC1F3ELS32_240930_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C1_ELS32.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C1_ELS32.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C1_ELS32.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C1_ELS32.xlsx"
+  }
+ },
+ "C1ELS32_P4home": {
+  "mouse": "C1ELS32",
+  "stage": "P4home",
+  "recording": "MouseC1F3ELS32_241001_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseC1F3ELS32_241001_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseC1F3ELS32_241001_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C1ELS32_P8": {
+  "mouse": "C1ELS32",
+  "stage": "P8",
+  "recording": "MouseC1F3ELS32_241005_001",
+  "lfp": "P8 Recordings/Data/MouseC1F3ELS32_241005_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC1F3ELS32_241005_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C1_ELS32.xlsx"
+  }
+ },
+ "C1ELS32_P14": {
+  "mouse": "C1ELS32",
+  "stage": "P14",
+  "recording": "MouseC1F3ELS32_241011_001",
+  "lfp": "P14 Recordings/Data/MouseC1F3ELS32_241011_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC1F3ELS32_241011_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C1_ELS32.xlsx"
+  }
+ },
+ "C1ELS32_P20": {
+  "mouse": "C1ELS32",
+  "stage": "P20",
+  "recording": "MouseC1F3ELS32_241017_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC1F3ELS32_241017_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC1F3ELS32_241017_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C2ELS18_Pre": {
+  "mouse": "C2ELS18",
+  "stage": "Pre",
+  "recording": "MouseC2F4ELS18_230802_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC2F4ELS18_230802_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC2F4ELS18_230802_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C2ELS18_E17": {
+  "mouse": "C2ELS18",
+  "stage": "E17",
+  "recording": "MouseC2F4ELS18_230820_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC2F4ELS18_230820_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC2F4ELS18_230820_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C2ELS18_P1": {
+  "mouse": "C2ELS18",
+  "stage": "P1",
+  "recording": "MouseC2F4ELS18_230823_001",
+  "lfp": "P1 Recordings/Data/MouseC2F4ELS18_230823_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC2F4ELS18_230823_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C2_ELS18.xlsx"
+  }
+ },
+ "C2ELS18_P3": {
+  "mouse": "C2ELS18",
+  "stage": "P3",
+  "recording": "MouseC2F4ELS18_230825_001",
+  "lfp": "P3 Recordings/Data/MouseC2F4ELS18_230825_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC2F4ELS18_230825_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C2_ELS18.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C2_ELS18.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C2_ELS18.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C2_ELS18.xlsx"
+  }
+ },
+ "C2ELS18_P8": {
+  "mouse": "C2ELS18",
+  "stage": "P8",
+  "recording": "MouseC2F4ELS18_230830_001",
+  "lfp": "P8 Recordings/Data/MouseC2F4ELS18_230830_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC2F4ELS18_230830_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C2_ELS18.xlsx"
+  }
+ },
+ "C2ELS18_P14": {
+  "mouse": "C2ELS18",
+  "stage": "P14",
+  "recording": "MouseC2F4ELS18_230905_001",
+  "lfp": "P14 Recordings/Data/MouseC2F4ELS18_230905_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC2F4ELS18_230905_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C2_ELS18.xlsx"
+  }
+ },
+ "C2ELS18_P20": {
+  "mouse": "C2ELS18",
+  "stage": "P20",
+  "recording": "MouseC2F4ELS18_230911_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC2F4ELS18_230911_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC2F4ELS18_230911_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS20_Pre": {
+  "mouse": "C5ELS20",
+  "stage": "Pre",
+  "recording": "MouseC5F4ELS20_230731_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC5F4ELS20_230731_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC5F4ELS20_230731_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS20_E17": {
+  "mouse": "C5ELS20",
+  "stage": "E17",
+  "recording": "MouseC5F4ELS20_230824_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC5F4ELS20_230824_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC5F4ELS20_230824_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS20_P1": {
+  "mouse": "C5ELS20",
+  "stage": "P1",
+  "recording": "MouseC5F4ELS20_230827_001",
+  "lfp": "P1 Recordings/Data/MouseC5F4ELS20_230827_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC5F4ELS20_230827_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C5_ELS20.xlsx"
+  }
+ },
+ "C5ELS20_P3": {
+  "mouse": "C5ELS20",
+  "stage": "P3",
+  "recording": "MouseC5F4ELS20_230829_001",
+  "lfp": "P3 Recordings/Data/MouseC5F4ELS20_230829_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC5F4ELS20_230829_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C5_ELS20.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C5_ELS20.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C5_ELS20.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C5_ELS20.xlsx"
+  }
+ },
+ "C5ELS20_P8": {
+  "mouse": "C5ELS20",
+  "stage": "P8",
+  "recording": "MouseC5F4ELS20_230903_001",
+  "lfp": "P8 Recordings/Data/MouseC5F4ELS20_230903_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC5F4ELS20_230903_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C5_ELS20.xlsx"
+  }
+ },
+ "C5ELS20_P14": {
+  "mouse": "C5ELS20",
+  "stage": "P14",
+  "recording": "MouseC5F4ELS20_230909_001",
+  "lfp": "P14 Recordings/Data/MouseC5F4ELS20_230909_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC5F4ELS20_230909_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C5_ELS20.xlsx"
+  }
+ },
+ "C5ELS20_P20": {
+  "mouse": "C5ELS20",
+  "stage": "P20",
+  "recording": "MouseC5F4ELS20_230915_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC5F4ELS20_230915_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC5F4ELS20_230915_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS40_Pre": {
+  "mouse": "C5ELS40",
+  "stage": "Pre",
+  "recording": "MouseC5F3ELS40_240903_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC5F3ELS40_240903_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC5F3ELS40_240903_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS40_E17": {
+  "mouse": "C5ELS40",
+  "stage": "E17",
+  "recording": "MouseC5F3ELS40_241014_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC5F3ELS40_241014_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC5F3ELS40_241014_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS40_P1": {
+  "mouse": "C5ELS40",
+  "stage": "P1",
+  "recording": "MouseC5F3ELS40_241017_001",
+  "lfp": "P1 Recordings/Data/MouseC5F3ELS40_241017_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC5F3ELS40_241017_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C5_ELS40.xlsx"
+  }
+ },
+ "C5ELS40_P3": {
+  "mouse": "C5ELS40",
+  "stage": "P3",
+  "recording": "MouseC5F3ELS40_241019_001",
+  "lfp": "P3 Recordings/Data/MouseC5F3ELS40_241019_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC5F3ELS40_241019_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C5_ELS40.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C5_ELS40.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C5_ELS40.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C5_ELS40.xlsx"
+  }
+ },
+ "C5ELS40_P4home": {
+  "mouse": "C5ELS40",
+  "stage": "P4home",
+  "recording": "MouseC5F3ELS40_241020_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseC5F3ELS40_241020_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseC5F3ELS40_241020_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C5ELS40_P8": {
+  "mouse": "C5ELS40",
+  "stage": "P8",
+  "recording": "MouseC5F3ELS40_241024_001",
+  "lfp": "P8 Recordings/Data/MouseC5F3ELS40_241024_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC5F3ELS40_241024_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C5_ELS40.xlsx"
+  }
+ },
+ "C5ELS40_P14": {
+  "mouse": "C5ELS40",
+  "stage": "P14",
+  "recording": "MouseC5F3ELS40_241030_001",
+  "lfp": "P14 Recordings/Data/MouseC5F3ELS40_241030_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC5F3ELS40_241030_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C5_ELS40.xlsx"
+  }
+ },
+ "C5ELS40_P20": {
+  "mouse": "C5ELS40",
+  "stage": "P20",
+  "recording": "MouseC5F3ELS40_241105_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC5F3ELS40_241105_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC5F3ELS40_241105_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C6ELS42_Pre": {
+  "mouse": "C6ELS42",
+  "stage": "Pre",
+  "recording": "MouseC6F5ELS42_240904_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC6F5ELS42_240904_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC6F5ELS42_240904_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C6ELS42_E17": {
+  "mouse": "C6ELS42",
+  "stage": "E17",
+  "recording": "MouseC6F5ELS42_241018_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC6F5ELS42_241018_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC6F5ELS42_241018_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C6ELS42_P1": {
+  "mouse": "C6ELS42",
+  "stage": "P1",
+  "recording": "MouseC6F5ELS42_241021_001",
+  "lfp": "P1 Recordings/Data/MouseC6F5ELS42_241021_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC6F5ELS42_241021_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C6_ELS42.xlsx"
+  }
+ },
+ "C6ELS42_P3": {
+  "mouse": "C6ELS42",
+  "stage": "P3",
+  "recording": "MouseC6F5ELS42_241023_001",
+  "lfp": "P3 Recordings/Data/MouseC6F5ELS42_241023_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC6F5ELS42_241023_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C6_ELS42.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C6_ELS42.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C6_ELS42.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C6_ELS42.xlsx"
+  }
+ },
+ "C6ELS42_P4home": {
+  "mouse": "C6ELS42",
+  "stage": "P4home",
+  "recording": "MouseC6F5ELS42_241024_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseC6F5ELS42_241024_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseC6F5ELS42_241024_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C6ELS42_P8": {
+  "mouse": "C6ELS42",
+  "stage": "P8",
+  "recording": "MouseC6F5ELS42_241028_001",
+  "lfp": "P8 Recordings/Data/MouseC6F5ELS42_241028_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC6F5ELS42_241028_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C6_ELS42.xlsx"
+  }
+ },
+ "C6ELS42_P14": {
+  "mouse": "C6ELS42",
+  "stage": "P14",
+  "recording": "MouseC6F5ELS42_241103_001",
+  "lfp": "P14 Recordings/Data/MouseC6F5ELS42_241103_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC6F5ELS42_241103_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C6_ELS42.xlsx"
+  }
+ },
+ "C6ELS42_P20": {
+  "mouse": "C6ELS42",
+  "stage": "P20",
+  "recording": "MouseC6F5ELS42_241108_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC6F5ELS42_241108_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC6F5ELS42_241108_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS11_Pre": {
+  "mouse": "C7ELS11",
+  "stage": "Pre",
+  "recording": "MouseC7ELS11_220608_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC7ELS11_220608_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC7ELS11_220608_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS11_E17": {
+  "mouse": "C7ELS11",
+  "stage": "E17",
+  "recording": "MouseC7ELS11_220711_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC7ELS11_220711_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC7ELS11_220711_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS11_P3": {
+  "mouse": "C7ELS11",
+  "stage": "P3",
+  "recording": "MouseC7ELS11_220716_001",
+  "lfp": "P3 Recordings/Data/MouseC7ELS11_220716_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC7ELS11_220716_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C7_ELS11.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C7_ELS11.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C7_ELS11.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C7_ELS11.xlsx"
+  }
+ },
+ "C7ELS11_P8": {
+  "mouse": "C7ELS11",
+  "stage": "P8",
+  "recording": "MouseC7ELS11_220721_001",
+  "lfp": "P8 Recordings/Data/MouseC7ELS11_220721_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC7ELS11_220721_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C7_ELS11.xlsx"
+  }
+ },
+ "C7ELS11_P14": {
+  "mouse": "C7ELS11",
+  "stage": "P14",
+  "recording": "MouseC7ELS11_220727_001",
+  "lfp": "P14 Recordings/Data/MouseC7ELS11_220727_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC7ELS11_220727_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C7_ELS11.xlsx"
+  }
+ },
+ "C7ELS11_P20": {
+  "mouse": "C7ELS11",
+  "stage": "P20",
+  "recording": "MouseC7ELS11_220802_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC7ELS11_220802_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC7ELS11_220802_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS22_Pre": {
+  "mouse": "C7ELS22",
+  "stage": "Pre",
+  "recording": "MouseC7F1ELS22_230808_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC7F1ELS22_230808_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC7F1ELS22_230808_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS22_E17": {
+  "mouse": "C7ELS22",
+  "stage": "E17",
+  "recording": "MouseC7F1ELS22_230901_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC7F1ELS22_230901_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC7F1ELS22_230901_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS22_P1": {
+  "mouse": "C7ELS22",
+  "stage": "P1",
+  "recording": "MouseC7F1ELS22_230905_001",
+  "lfp": "P1 Recordings/Data/MouseC7F1ELS22_230905_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC7F1ELS22_230905_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C7_ELS22.xlsx"
+  }
+ },
+ "C7ELS22_P3": {
+  "mouse": "C7ELS22",
+  "stage": "P3",
+  "recording": "MouseC7F1ELS22_230907_001",
+  "lfp": "P3 Recordings/Data/MouseC7F1ELS22_230907_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC7F1ELS22_230907_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C7_ELS22.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C7_ELS22.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C7_ELS22.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C7_ELS22.xlsx"
+  }
+ },
+ "C7ELS22_P8": {
+  "mouse": "C7ELS22",
+  "stage": "P8",
+  "recording": "MouseC7F1ELS22_230912_001",
+  "lfp": "P8 Recordings/Data/MouseC7F1ELS22_230912_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC7F1ELS22_230912_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C7_ELS22.xlsx"
+  }
+ },
+ "C7ELS22_P14": {
+  "mouse": "C7ELS22",
+  "stage": "P14",
+  "recording": "MouseC7F1ELS22_230918_001",
+  "lfp": "P14 Recordings/Data/MouseC7F1ELS22_230918_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC7F1ELS22_230918_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C7_ELS22.xlsx"
+  }
+ },
+ "C7ELS22_P20": {
+  "mouse": "C7ELS22",
+  "stage": "P20",
+  "recording": "MouseC7F1ELS22_230924_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC7F1ELS22_230924_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC7F1ELS22_230924_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS45_Pre": {
+  "mouse": "C7ELS45",
+  "stage": "Pre",
+  "recording": "MouseC7F2ELS45_240904_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseC7F2ELS45_240904_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseC7F2ELS45_240904_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS45_E17": {
+  "mouse": "C7ELS45",
+  "stage": "E17",
+  "recording": "MouseC7F2ELS45_241019_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseC7F2ELS45_241019_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseC7F2ELS45_241019_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS45_P1": {
+  "mouse": "C7ELS45",
+  "stage": "P1",
+  "recording": "MouseC7F2ELS45_241022_001",
+  "lfp": "P1 Recordings/Data/MouseC7F2ELS45_241022_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseC7F2ELS45_241022_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/C7_ELS45.xlsx"
+  }
+ },
+ "C7ELS45_P3": {
+  "mouse": "C7ELS45",
+  "stage": "P3",
+  "recording": "MouseC7F2ELS45_241024_001",
+  "lfp": "P3 Recordings/Data/MouseC7F2ELS45_241024_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseC7F2ELS45_241024_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/C7_ELS45.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/C7_ELS45.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/C7_ELS45.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/C7_ELS45.xlsx"
+  }
+ },
+ "C7ELS45_P4home": {
+  "mouse": "C7ELS45",
+  "stage": "P4home",
+  "recording": "MouseC7F2ELS45_241025_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseC7F2ELS45_241025_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseC7F2ELS45_241025_001_CHANS.mat",
+  "scoring": {}
+ },
+ "C7ELS45_P8": {
+  "mouse": "C7ELS45",
+  "stage": "P8",
+  "recording": "MouseC7F2ELS45_241029_001",
+  "lfp": "P8 Recordings/Data/MouseC7F2ELS45_241029_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseC7F2ELS45_241029_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/C7_ELS45.xlsx"
+  }
+ },
+ "C7ELS45_P14": {
+  "mouse": "C7ELS45",
+  "stage": "P14",
+  "recording": "MouseC7F2ELS45_241104_001",
+  "lfp": "P14 Recordings/Data/MouseC7F2ELS45_241104_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseC7F2ELS45_241104_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/C7_ELS45.xlsx"
+  }
+ },
+ "C7ELS45_P20": {
+  "mouse": "C7ELS45",
+  "stage": "P20",
+  "recording": "MouseC7F2ELS45_241108_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseC7F2ELS45_241108_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseC7F2ELS45_241108_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS51_Pre": {
+  "mouse": "ECL2ELS51",
+  "stage": "Pre",
+  "recording": "MouseECL2_ELS51_260408",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseECL2_ELS51_260408_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseECL2_ELS51_260408_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS51_E17": {
+  "mouse": "ECL2ELS51",
+  "stage": "E17",
+  "recording": "MouseECL2_ELS51_260511_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseECL2_ELS51_260511_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseECL2_ELS51_260511_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS51_P1": {
+  "mouse": "ECL2ELS51",
+  "stage": "P1",
+  "recording": "MouseECL2_ELS51_260516_001",
+  "lfp": "P1 Recordings/Data/MouseECL2_ELS51_260516_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseECL2_ELS51_260516_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/ECL2_ELS51.xlsx"
+  }
+ },
+ "ECL2ELS51_P3": {
+  "mouse": "ECL2ELS51",
+  "stage": "P3",
+  "recording": "MouseECL2_ELS51_260518_001",
+  "lfp": "P3 Recordings/Data/MouseECL2_ELS51_260518_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseECL2_ELS51_260518_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/ECL2_ELS51.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/ECL2_ELS51.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/ECL2_ELS51.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/ECL2_ELS51.xlsx"
+  }
+ },
+ "ECL2ELS51_P4home": {
+  "mouse": "ECL2ELS51",
+  "stage": "P4home",
+  "recording": "MouseECL2_ELS51_260519_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseECL2_ELS51_260519_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseECL2_ELS51_260519_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS51_P8": {
+  "mouse": "ECL2ELS51",
+  "stage": "P8",
+  "recording": "MouseECL2_ELS51_260523_001",
+  "lfp": "P8 Recordings/Data/MouseECL2_ELS51_260523_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseECL2_ELS51_260523_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/ECL2_ELS51.xlsx"
+  }
+ },
+ "ECL2ELS51_P14": {
+  "mouse": "ECL2ELS51",
+  "stage": "P14",
+  "recording": "MouseECL2_ELS51_260529_001",
+  "lfp": "P14 Recordings/Data/MouseECL2_ELS51_260529_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseECL2_ELS51_260529_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/ECL2_ELS51.xlsx"
+  }
+ },
+ "ECL2ELS51_P20": {
+  "mouse": "ECL2ELS51",
+  "stage": "P20",
+  "recording": "MouseECL2_ELS51_260604_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseECL2_ELS51_260604_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseECL2_ELS51_260604_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS52_Pre": {
+  "mouse": "ECL2ELS52",
+  "stage": "Pre",
+  "recording": "MouseECL2_ELS52_260408_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseECL2_ELS52_260408_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseECL2_ELS52_260408_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS52_E17": {
+  "mouse": "ECL2ELS52",
+  "stage": "E17",
+  "recording": "MouseECL2_ELS52_260511_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseECL2_ELS52_260511_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseECL2_ELS52_260511_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS52_P1": {
+  "mouse": "ECL2ELS52",
+  "stage": "P1",
+  "recording": "MouseECL2_ELS52_260514_001",
+  "lfp": "P1 Recordings/Data/MouseECL2_ELS52_260514_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseECL2_ELS52_260514_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/ECL2_ELS52.xlsx"
+  }
+ },
+ "ECL2ELS52_P3": {
+  "mouse": "ECL2ELS52",
+  "stage": "P3",
+  "recording": "MouseECL2_ELS52_260516_001",
+  "lfp": "P3 Recordings/Data/MouseECL2_ELS52_260516_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseECL2_ELS52_260516_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/ECL2_ELS52.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/ECL2_ELS52.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/ECL2_ELS52.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/ECL2_ELS52.xlsx"
+  }
+ },
+ "ECL2ELS52_P4home": {
+  "mouse": "ECL2ELS52",
+  "stage": "P4home",
+  "recording": "MouseECL2_ELS52_260517_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseECL2_ELS52_260517_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseECL2_ELS52_260517_001_CHANS.mat",
+  "scoring": {}
+ },
+ "ECL2ELS52_P8": {
+  "mouse": "ECL2ELS52",
+  "stage": "P8",
+  "recording": "MouseECL2_ELS52_260521_001",
+  "lfp": "P8 Recordings/Data/MouseECL2_ELS52_260521_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseECL2_ELS52_260521_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/ECL2_ELS52.xlsx"
+  }
+ },
+ "ECL2ELS52_P14": {
+  "mouse": "ECL2ELS52",
+  "stage": "P14",
+  "recording": "MouseECL2_ELS52_260527_001",
+  "lfp": "P14 Recordings/Data/MouseECL2_ELS52_260527_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseECL2_ELS52_260527_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/ECL2_ELS52.xlsx"
+  }
+ },
+ "ECL2ELS52_P20": {
+  "mouse": "ECL2ELS52",
+  "stage": "P20",
+  "recording": "MouseECL2_ELS52_260602_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseECL2_ELS52_260602_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseECL2_ELS52_260602_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E1ELS33_Pre": {
+  "mouse": "E1ELS33",
+  "stage": "Pre",
+  "recording": "MouseE1F4ELS33_240829_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE1F4ELS33_240829_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE1F4ELS33_240829_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E1ELS33_E17": {
+  "mouse": "E1ELS33",
+  "stage": "E17",
+  "recording": "MouseE1F4ELS33_240923_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE1F4ELS33_240923_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE1F4ELS33_240923_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E1ELS33_P1": {
+  "mouse": "E1ELS33",
+  "stage": "P1",
+  "recording": "MouseE1F4ELS33_240926_001",
+  "lfp": "P1 Recordings/Data/MouseE1F4ELS33_240926_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseE1F4ELS33_240926_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/E1_ELS33.xlsx"
+  }
+ },
+ "E1ELS33_P3": {
+  "mouse": "E1ELS33",
+  "stage": "P3",
+  "recording": "MouseE1F4ELS33_240928_001",
+  "lfp": "P3 Recordings/Data/MouseE1F4ELS33_240928_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE1F4ELS33_240928_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E1_ELS33.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E1_ELS33.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/E1_ELS33.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E1_ELS33.xlsx"
+  }
+ },
+ "E1ELS33_P4home": {
+  "mouse": "E1ELS33",
+  "stage": "P4home",
+  "recording": "MouseE1F4ELS33_240929_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseE1F4ELS33_240929_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseE1F4ELS33_240929_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E1ELS33_P8": {
+  "mouse": "E1ELS33",
+  "stage": "P8",
+  "recording": "MouseE1F4ELS33_241003_001",
+  "lfp": "P8 Recordings/Data/MouseE1F4ELS33_241003_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE1F4ELS33_241003_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E1_ELS33.xlsx"
+  }
+ },
+ "E1ELS33_P14": {
+  "mouse": "E1ELS33",
+  "stage": "P14",
+  "recording": "MouseE1F4ELS33_241010_001",
+  "lfp": "P14 Recordings/Data/MouseE1F4ELS33_241010_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseE1F4ELS33_241010_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/E1_ELS33.xlsx"
+  }
+ },
+ "E1ELS33_P20": {
+  "mouse": "E1ELS33",
+  "stage": "P20",
+  "recording": "MouseE1F4ELS33_241015_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseE1F4ELS33_241015_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseE1F4ELS33_241015_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E2ELS3_Pre": {
+  "mouse": "E2ELS3",
+  "stage": "Pre",
+  "recording": "MouseE2ELS3_220607_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE2ELS3_220607_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE2ELS3_220607_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E2ELS3_E17": {
+  "mouse": "E2ELS3",
+  "stage": "E17",
+  "recording": "MouseE2ELS3_220702_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE2ELS3_220702_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE2ELS3_220702_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E2ELS3_P3": {
+  "mouse": "E2ELS3",
+  "stage": "P3",
+  "recording": "MouseE2ELS3_220706_001",
+  "lfp": "P3 Recordings/Data/MouseE2ELS3_220706_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE2ELS3_220706_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E2_ELS3.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E2_ELS3.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E2_ELS3.xlsx"
+  }
+ },
+ "E2ELS3_P8": {
+  "mouse": "E2ELS3",
+  "stage": "P8",
+  "recording": "MouseE2ELS3_220711_001",
+  "lfp": "P8 Recordings/Data/MouseE2ELS3_220711_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE2ELS3_220711_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E2_ELS3.xlsx"
+  }
+ },
+ "E2ELS3_P14": {
+  "mouse": "E2ELS3",
+  "stage": "P14",
+  "recording": "MouseE2ELS3_220717_001",
+  "lfp": "P14 Recordings/Data/MouseE2ELS3_220717_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseE2ELS3_220717_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/E2_ELS3.xlsx"
+  }
+ },
+ "E2ELS3_P20": {
+  "mouse": "E2ELS3",
+  "stage": "P20",
+  "recording": "MouseE2ELS3_220723_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseE2ELS3_220723_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseE2ELS3_220723_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E3ELS37_Pre": {
+  "mouse": "E3ELS37",
+  "stage": "Pre",
+  "recording": "MouseE3F1ELS37_240902_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE3F1ELS37_240902_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE3F1ELS37_240902_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E3ELS37_E17": {
+  "mouse": "E3ELS37",
+  "stage": "E17",
+  "recording": "MouseE3F1ELS37_241011_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE3F1ELS37_241011_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE3F1ELS37_241011_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E3ELS37_P1": {
+  "mouse": "E3ELS37",
+  "stage": "P1",
+  "recording": "MouseE3F1ELS37_241014_001",
+  "lfp": "P1 Recordings/Data/MouseE3F1ELS37_241014_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseE3F1ELS37_241014_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/E3_ELS37.xlsx"
+  }
+ },
+ "E3ELS37_P3": {
+  "mouse": "E3ELS37",
+  "stage": "P3",
+  "recording": "MouseE3F1ELS37_241016_001",
+  "lfp": "P3 Recordings/Data/MouseE3F1ELS37_241016_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE3F1ELS37_241016_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E3_ELS37.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E3_ELS37.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/E3_ELS37.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E3_ELS37.xlsx"
+  }
+ },
+ "E3ELS37_P4home": {
+  "mouse": "E3ELS37",
+  "stage": "P4home",
+  "recording": "MouseE3F1ELS37_241017_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseE3F1ELS37_241017_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseE3F1ELS37_241017_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E3ELS37_P8": {
+  "mouse": "E3ELS37",
+  "stage": "P8",
+  "recording": "MouseE3F1ELS37_241021_001",
+  "lfp": "P8 Recordings/Data/MouseE3F1ELS37_241021_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE3F1ELS37_241021_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E3_ELS37.xlsx"
+  }
+ },
+ "E3ELS37_P14": {
+  "mouse": "E3ELS37",
+  "stage": "P14",
+  "recording": "MouseE3F1ELS37_241027_001",
+  "lfp": "P14 Recordings/Data/MouseE3F1ELS37_241027_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseE3F1ELS37_241027_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/E3_ELS37.xlsx"
+  }
+ },
+ "E3ELS37_P20": {
+  "mouse": "E3ELS37",
+  "stage": "P20",
+  "recording": "MouseE3F1ELS37_241102_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseE3F1ELS37_241102_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseE3F1ELS37_241102_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E4ELS39_Pre": {
+  "mouse": "E4ELS39",
+  "stage": "Pre",
+  "recording": "MouseE4F2ELS39_240902_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE4F2ELS39_240902_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE4F2ELS39_240902_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E4ELS39_E17": {
+  "mouse": "E4ELS39",
+  "stage": "E17",
+  "recording": "MouseE4F2ELS39_241016_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE4F2ELS39_241016_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE4F2ELS39_241016_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E4ELS39_P1": {
+  "mouse": "E4ELS39",
+  "stage": "P1",
+  "recording": "MouseE4F2ELS39_241019_001",
+  "lfp": "P1 Recordings/Data/MouseE4F2ELS39_241019_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseE4F2ELS39_241019_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/E4_ELS39.xlsx"
+  }
+ },
+ "E4ELS39_P3": {
+  "mouse": "E4ELS39",
+  "stage": "P3",
+  "recording": "MouseE4F2ELS39_241021_001",
+  "lfp": "P3 Recordings/Data/MouseE4F2ELS39_241021_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE4F2ELS39_241021_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E4_ELS39.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E4_ELS39.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/E4_ELS39.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E4_ELS39.xlsx"
+  }
+ },
+ "E4ELS39_P4home": {
+  "mouse": "E4ELS39",
+  "stage": "P4home",
+  "recording": "MouseE4F2ELS39_241022_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseE4F2ELS39_241022_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseE4F2ELS39_241022_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E4ELS39_P8": {
+  "mouse": "E4ELS39",
+  "stage": "P8",
+  "recording": "MouseE4F2ELS39_241026_001",
+  "lfp": "P8 Recordings/Data/MouseE4F2ELS39_241026_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE4F2ELS39_241026_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E4_ELS39.xlsx"
+  }
+ },
+ "E4ELS39_P14": {
+  "mouse": "E4ELS39",
+  "stage": "P14",
+  "recording": "MouseE4F2ELS39_241101_001",
+  "lfp": "P14 Recordings/Data/MouseE4F2ELS39_241101_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseE4F2ELS39_241101_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/E4_ELS39.xlsx"
+  }
+ },
+ "E4ELS39_P20": {
+  "mouse": "E4ELS39",
+  "stage": "P20",
+  "recording": "MouseE4F2ELS39_241107_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseE4F2ELS39_241107_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseE4F2ELS39_241107_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E5ELS41_Pre": {
+  "mouse": "E5ELS41",
+  "stage": "Pre",
+  "recording": "MouseE5F1ELS41_240903_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE5F1ELS41_240903_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE5F1ELS41_240903_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E5ELS41_E17": {
+  "mouse": "E5ELS41",
+  "stage": "E17",
+  "recording": "MouseE5F1ELS41_241101_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE5F1ELS41_241101_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE5F1ELS41_241101_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E5ELS41_P1": {
+  "mouse": "E5ELS41",
+  "stage": "P1",
+  "recording": "MouseE5F1ELS41_241104_001",
+  "lfp": "P1 Recordings/Data/MouseE5F1ELS41_241104_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseE5F1ELS41_241104_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/E5_ELS41.xlsx"
+  }
+ },
+ "E5ELS41_P3": {
+  "mouse": "E5ELS41",
+  "stage": "P3",
+  "recording": "MouseE5F1ELS41_241106_001",
+  "lfp": "P3 Recordings/Data/MouseE5F1ELS41_241106_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE5F1ELS41_241106_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E5_ELS41.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E5_ELS41.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E5_ELS41.xlsx"
+  }
+ },
+ "E5ELS41_P4home": {
+  "mouse": "E5ELS41",
+  "stage": "P4home",
+  "recording": "MouseE5F1ELS41_241107_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseE5F1ELS41_241107_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseE5F1ELS41_241107_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E5ELS41_P8": {
+  "mouse": "E5ELS41",
+  "stage": "P8",
+  "recording": "MouseE5F1ELS41_241114_001",
+  "lfp": "P8 Recordings/Data/MouseE5F1ELS41_241114_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE5F1ELS41_241114_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E5_ELS41.xlsx"
+  }
+ },
+ "E6ELS44_Pre": {
+  "mouse": "E6ELS44",
+  "stage": "Pre",
+  "recording": "MouseE6F4ELS44_240904_001",
+  "lfp": "Pre-conception Recordings/Pre-conception homecage/Data/MouseE6F4ELS44_240904_001_LFP.mat",
+  "chans": "Pre-conception Recordings/Pre-conception homecage/CHANS/MouseE6F4ELS44_240904_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E6ELS44_E17": {
+  "mouse": "E6ELS44",
+  "stage": "E17",
+  "recording": "MouseE6F4ELS44_241017_001",
+  "lfp": "Gestational Recordings_E17/Data/MouseE6F4ELS44_241017_001_LFP.mat",
+  "chans": "Gestational Recordings_E17/CHANS/MouseE6F4ELS44_241017_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E6ELS44_P1": {
+  "mouse": "E6ELS44",
+  "stage": "P1",
+  "recording": "MouseE6F4ELS44_241020_001",
+  "lfp": "P1 Recordings/Data/MouseE6F4ELS44_241020_001_LFP.mat",
+  "chans": "P1 Recordings/CHANS/MouseE6F4ELS44_241020_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P1 Recordings/Behavioral Scoring/Maternal Behaviors/on-nest/E6_ELS44.xlsx"
+  }
+ },
+ "E6ELS44_P3": {
+  "mouse": "E6ELS44",
+  "stage": "P3",
+  "recording": "MouseE6F4ELS44_241022_001",
+  "lfp": "P3 Recordings/Data/MouseE6F4ELS44_241022_001_LFP.mat",
+  "chans": "P3 Recordings/CHANS/MouseE6F4ELS44_241022_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P3 Recordings/Behavioral Scoring/maternal behaviors/on-nest/Excel/E6_ELS44.xlsx",
+   "licking": "P3 Recordings/Behavioral Scoring/maternal behaviors/licking_grooming (of pups)/E6_ELS44.xlsx",
+   "nursing": "P3 Recordings/Behavioral Scoring/maternal behaviors/nursing/E6_ELS44.xlsx",
+   "selfgroom": "P3 Recordings/Behavioral Scoring/non-maternal behaviors/grooming (of self)/E6_ELS44.xlsx"
+  }
+ },
+ "E6ELS44_P4home": {
+  "mouse": "E6ELS44",
+  "stage": "P4home",
+  "recording": "MouseE6F4ELS44_241023_001",
+  "lfp": "P4 Recordings/Home cage pup retrieval/Data/MouseE6F4ELS44_241023_001_LFP.mat",
+  "chans": "P4 Recordings/Home cage pup retrieval/CHANS/MouseE6F4ELS44_241023_001_CHANS.mat",
+  "scoring": {}
+ },
+ "E6ELS44_P8": {
+  "mouse": "E6ELS44",
+  "stage": "P8",
+  "recording": "MouseE6F4ELS44_241027_001",
+  "lfp": "P8 Recordings/Data/MouseE6F4ELS44_241027_001_LFP.mat",
+  "chans": "P8 Recordings/CHANS/MouseE6F4ELS44_241027_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P8 Recordings/Behavioral Scoring/on-nest/E6_ELS44.xlsx"
+  }
+ },
+ "E6ELS44_P14": {
+  "mouse": "E6ELS44",
+  "stage": "P14",
+  "recording": "MouseE6F4ELS44_241102_001",
+  "lfp": "P14 Recordings/Data/MouseE6F4ELS44_241102_001_LFP.mat",
+  "chans": "P14 Recordings/CHANS/MouseE6F4ELS44_241102_001_CHANS.mat",
+  "scoring": {
+   "on_nest": "P14 Recordings/Behavioral Scoring/on-nest/E6_ELS44.xlsx"
+  }
+ },
+ "E6ELS44_P20": {
+  "mouse": "E6ELS44",
+  "stage": "P20",
+  "recording": "MouseE6F4ELS44_241108_001",
+  "lfp": "P20 Home Cage Recording/Data/MouseE6F4ELS44_241108_001_LFP.mat",
+  "chans": "P20 Home Cage Recording/CHANS/MouseE6F4ELS44_241108_001_CHANS.mat",
+  "scoring": {}
+ }
+}
