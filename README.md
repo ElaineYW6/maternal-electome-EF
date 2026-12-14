@@ -32,7 +32,7 @@ Mean ± SEM over mice; AUC within each mouse, 0.5 = chance. The EFs are trained 
 ## Install
 
 ```bash
-git clone https://github.com/ElaineYilinW/maternal-electome-EF.git
+git clone https://github.com/ElaineYW6/maternal-electome-EF.git
 ```
 
 ```bash

@@ -35,7 +35,7 @@ dependencies = [
 
 
 [project.urls]
-Homepage = "https://github.com/ElaineYilinW/maternal-electome-EF"
+Homepage = "https://github.com/ElaineYW6/maternal-electome-EF"
 
 [tool.setuptools.packages.find]
 where = ["src"]
